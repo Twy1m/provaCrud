@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/cad_beneficio.js" defer></script>
+    <title>Homepage</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Homepage</a>
+            <a href="./list_beneficio.html">Listar</a>
+            <a href="./cons_beneficio.html">Consultar</a>
+            <a href="./apag_beneficio.html">Apagar</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Cadastrar</h1>
+        <form>
+            <label for="nome">Nome do colaborador: </label><br>
+            <input type="text" id="nome" placeholder="EX: José da Silva"><br>
+
+            <label for="cargo">Cargo: </label><br>
+            <input type="text" id="cargo" placeholder="EX: Estagiario"><br>
+
+            <label for="salario">Salario: </label><br>
+            <input type="text" id="salario" placeholder="EX: 5000"><br>
+
+            <label for="horas">Horas Mensais de Home Office </label><br>
+            <input type="text" id="horas" placeholder="EX: 40"><br>
+
+            <select name="categoria" id="categoria">Categoria de Auxilio
+                <option value="estagio">Estágio</option>
+                <option value="pleno">Pleno</option>
+                <option value="senior">Sênior</option>
+            </select><br>
+
+        </form>
+        <button id="btn_cad">Cadastrar</button>
+
+        <div id="res"></div>
+    </main>
+</body>
+
+</html>

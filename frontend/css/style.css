@@ -1,0 +1,40 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: #00BFFF;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    margin: 10px;
+}
+
+nav{
+    margin-top: 10px;
+    font-size: 1.5rem;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+}
+h1{
+    margin: 10px;
+}
+label,
+input, 
+select,
+button{
+    margin: 10px;
+    font-size: 1.25rem;
+    
+}
+input,
+select,
+button{
+    background-color: black;
+    color: white;
+}
